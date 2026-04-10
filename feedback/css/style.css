@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Mulish', sans-serif;
+    background-color: #f4f4f4;
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+    overflow: hidden;
+}
+
+.panel-container{
+    width: 400px;
+    background-color:#fff;
+    border-radius: 5px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+    font-size: 90%;
+    text-align: center;
+    padding: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.rating-container{
+    display: flex;
+    margin: 20px 0px;
+}
+
+.rating{
+    padding: 20px;
+    cursor: pointer;
+}
+
+.rating:hover,
+.rating.active{
+    border-radius: 5px;
+    box-shadow:1px 1px 10px rgba(0,0,0,0.3);
+}
+
+.rating img{
+    width: 40px;
+}
+
+.rating small{
+    display: inline-block;
+    columns: #555;
+    margin: 10px 0px;
+}
+
+.rating:hover small,
+.rating.active small{
+    color: blue;
+}
+
+.btn{
+    background-color:gray;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+.btn:focus{
+    outline: 0;
+}
+
+.btn:active{
+    transform: scale(0.98);
+}
+
+.fa-heart{
+    color: red;
+    font-size: 30px;
+    margin-bottom: 10px;
+
+}

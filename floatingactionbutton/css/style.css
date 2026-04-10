@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+
+    margin: 0;
+    overflow: hidden;
+}
+a{
+    text-decoration: none;
+    color:#fff;
+}
+
+.btn-icon{
+    width: 5rem;
+    height: 5rem;
+
+    background-color:rgb(240, 57, 169);
+    color: #fff;
+    border-radius: 100%;
+    font-size: 1.5rem;
+    cursor: pointer;
+
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    bottom: 1.5rem;
+    right: 3rem;
+
+    transition: all 0.3s;
+}
+
+.btns.show .btn-icon:nth-of-type(1){
+    background-color:rgb(6, 6, 146);
+    bottom:7.5rem;
+}
+
+.btns.show .btn-icon:nth-of-type(2){
+    background-color: rgb(94, 192, 231);
+    bottom: 12.3rem;
+}
+
+.btns.show .btn-icon:nth-of-type(3){
+    background-color:rgba(36, 226, 30, 0.938) ;
+    bottom: 17.3rem;
+}
+
+.btns.show .btn-icon:nth-of-type(4){
+    background-color:rgb(245, 166, 21) ;
+    bottom: 22.3rem;
+}
+
+.btns .btn-icon{
+    width: 4rem;
+    height: 4rem;
+    font-size: 1rem;
+
+    right: 3.5rem;
+}
+
+
+.btns  + .btn-icon i{
+    animation: myani 2s linear infinite ;
+}
+
+.btns.show + .btn-icon i{
+    animation: myani 2s linear  reverse infinite;
+}
+
+@keyframes myani {
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform: rotate(1turn);
+    }
+}
+

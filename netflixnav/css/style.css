@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@1,300&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Mulish', sans-serif;
+    background-color: #f5f5f5;
+    columns: #444;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin: 0;
+    overflow: hidden;
+
+    position: relative;
+}
+
+.logo{
+    width: 150px;
+}
+
+.text{
+    text-transform: uppercase;
+}
+
+.nav-btn{
+    font-size: 20px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.open-btn{
+    position: absolute;
+    top:10px;
+    left: 10px;
+}
+
+.nav{
+    position: absolute;
+    top:0;
+    left: 0;
+
+    height: 100vh;
+
+    transform: translate(-100%);
+
+    transition: all 0.3s ease;
+}
+
+.nav.active{
+    transform: translate(0%);
+}
+
+.nav-black{
+    width: 60%;
+    max-width: 450px;
+    min-width: 320px;
+    background-color: #000;
+
+    transition-delay: 0.4s;
+}
+
+.nav-black.active{
+    transition-delay: 0s;
+}
+
+.nav-red{
+    width: 95%;
+    background-color: red;
+
+    transition-delay: 0.2s;
+}
+
+.nav-red.active{
+    transition-delay: 0.2s;
+}
+
+.nav-white{
+    width: 95%;
+    background-color: white;
+    padding: 40px;
+
+    position: relative;
+
+    transition-delay: 0s;
+}
+
+.nav-white.active{
+    transition-delay: 0.4s;
+}
+
+.close-btn{
+    position: absolute;
+    top:40px;
+    right:30px;
+    opacity: 0.3;
+}
+
+.list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.list li{
+    margin:20px 0px;
+    list-style-type: none;
+}
+
+.list li a{
+    color:#666;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.list ul{
+    padding-left: 20px;
+}
